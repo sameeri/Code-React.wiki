@@ -18,3 +18,18 @@ The following are the methods in each class.
 |----------------|-------------------|----------------------------|
 |componentWillMount|Yes|Yes|
 |componentDidMount|Yes|Yes|
+
+## Updating
+
+|Lifecycle method|one time invocation|called during initial render|
+|----------------|-------------------|----------------------------|
+|componentWillRecieveProps|No|No|
+|shouldComponentUpdate|No|No|
+|componentWillUpdate|No|No|
+|componentDidUpdate|No|No|
+
+## UnMounting
+
+|Lifecycle method|one time invocation|called during initial render|
+|----------------|-------------------|----------------------------|
+|componentWillUnMount|Yes|No|

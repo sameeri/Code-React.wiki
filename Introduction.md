@@ -1,11 +1,12 @@
-React Key notes:
+## React Key notes:
+
 * React is a view library. It can be thought of as the 'V' in an MVC framework.
   For example, Angular, which is an MVC framework, can use react for it's V.
 * React helps you to think in terms of re-usable components.
 * It helps you build these components, by providing an interface, an API.
 * So essentially it's a component builder.
 
-Building components:
+## Building components:
 
 * The React library exposes a global `React` namespace that developers can interact with.
 * You can use `console.log(React)` to see what the API looks like.
@@ -18,15 +19,16 @@ Building components:
 * This component definition that you create can be used as many times you want in your application.
 * It can be separated out into it's own project as a standalone, and you can build a library of such components for use in all your applications. All your applications use the same components, the same terminology.
 
-What is a specification object?
+## What is a specification object?
 
-* A `specification object` specifies details about the Component you are going to create.
+* A component `specification object` specifies details about the Component you are going to create.
 * A component could be simple or could be very complex.
 * The specification object abides by the rules of React.
 * It should have a render() function, that would be invoked by React when it is instructed to render a component onto the screen using `React.render()`.
 * In other words, after you create a component, you would like to use the component and make it appear on the screen, in your application. To do this, you would invoke React.render() and React would call the component's render() function internally, to actually render the component onto the screen.
 * The render() should  return a single child(node). The single node can be complex in it's structure.
-Component Structure
+
+## Component Structure
 * If you take any html element, you can think of it as a component too.
 * We can call them native html components.
 * They have already been specified and the browser, like react is it's manager.
@@ -43,7 +45,7 @@ Component Structure
 * The this.state should be only changed(this is a recommendation) via the `setState()` function.
 * If the this.state object changes via the setState() method, then React would automatically re-render the component.
 
-Component Manager
+## Component Manager
 * Thus, React is also a component manager. It helps you specify components, create the components for you from such a specification and render it on the screen. 
 * In the whole process, React is doing a bunch of stuff.
 * Let's reiterate.

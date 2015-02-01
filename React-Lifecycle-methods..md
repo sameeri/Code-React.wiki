@@ -6,9 +6,9 @@ When a component is asked to be rendered,
 
 To manage the component, in the life cycle of a component, React provides three classes of interfaces for the developer.
 
-* Mounting
-* Updating 
-* Unmounting
+* `Mounting`
+* `Updating`
+* `Unmounting`
 
 The following are the methods in each class.
 

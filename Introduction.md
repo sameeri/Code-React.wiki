@@ -10,10 +10,11 @@ Building components:
 * The React library exposes a global `React` namespace that developers can interact with.
 * You can use `console.log(React)` to see what the API looks like.
 * At the core of React, you should try to think about it as a `Component Builder`.
-* To build a component, `createClass(specificationObject)` should be used.
+* To build a component, the api, `createClass(specificationObject)` should be used.
 * When you call React.createClass(specificationObject), you are just creating a component definition. That's all.
   This does not mean, the component will automatically appear on the screen.
-* To make it appear on the screen, you would use another API method, `React.render()` or `React.renderComponent()`.
+* To make it appear on the screen, you would use another API method, `React.render( ReactElement element,
+  DOMElement container)` or `React.renderComponent( ReactElement element,  DOMElement container)`.
 * This component definition that you create can be used as many times you want in your application.
 * It can be separated out into it's own project as a standalone, and you can build a library of such components for use in all your applications. All your applications use the same components, the same terminology.
 
@@ -50,5 +51,12 @@ Component Manager
 * He describes a component and makes a component specification using React.createClass(specificationObject).
 * This description tells React, what the component structure is, how it should appear, and the behavior of the component when a user interacts with it.
 * A developer would now want to use this component.
-* She would use, React.render() or React.renderComponent()
-* The component specification object 
+* She would use, React.render(Component, DOMElementContainer) or React.renderComponent(Component, DOMElementContainer) to render the component.
+* The component class is found by React, an instance of it is created, and eventually React puts it on the screen.
+* The user interacts with the component, and it might result in some kind of internal data change via setState(), and then this makes React() to re-render the component.
+* But instead of doing a complete re-render, it partially does using a concept called `Virtual DOM`. It checks against changes and only updates the changes.
+* This diffing and partial re-rendering is what makes React ultra-fast.
+* So, a component, in the view of React has a lifecylce, from specification, to rendering to updating...
+* To enable developer to do things with their components, just as any other framework, library, it provides, certain life-cycle event hooks.
+* These life cycle methods when implemented, React would invoke them internally!
+*

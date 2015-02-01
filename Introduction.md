@@ -59,4 +59,4 @@ Component Manager
 * So, a component, in the view of React has a lifecylce, from specification, to rendering to updating...
 * To enable developer to do things with their components, just as any other framework, library, it provides, certain life-cycle event hooks.
 * These life cycle methods when implemented, React would invoke them internally!
-*
+* The various methods are executed at specific points in a component's lifecycle.

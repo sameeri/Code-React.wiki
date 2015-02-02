@@ -8,6 +8,6 @@ This repository will discuss the React.js library.
 
 [Pictorial representation of a component](Pictorial-representation-of-a-component)
 
-[React component's lifecycle method](React-Component-Lifecycle-methods)
+[React component's lifecycle methods](React-Component-Lifecycle-methods)
 
 [Resources](Resources)

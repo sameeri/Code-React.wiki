@@ -5,6 +5,10 @@
 * React helps you to think in terms of re-usable components.
 * It helps you build these components, by providing an interface, an API.
 * So essentially it's a component builder.
+* React also helps render, and manage a component.
+* React uses a clever way of representing a DOM structure as a JavaScript object called Virtual DOM.
+* To update any changes on the screen based on data changes, interactions, React just observes the differences and only updates the differences. This makes React super fast.
+
 
 ## Building components:
 

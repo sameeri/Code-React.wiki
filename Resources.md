@@ -1,12 +1,14 @@
 A list of useful resources...
 
+[How to think in terms of React components](http://facebook.github.io/react/docs/thinking-in-react.html)
+
 [A Facebook like Comment Box tutorial](http://facebook.github.io/react/docs/tutorial.html)
 
 [The Simian's talk on Angular vs React](https://github.com/the-simian/OKCJS-December-2014-Angular-and-React)
 
 [Online JSX Compiler] (http://facebook.github.io/react/jsx-compiler.html)
 
-[How to think in terms of React components](http://facebook.github.io/react/docs/thinking-in-react.html)
+
 
 
 

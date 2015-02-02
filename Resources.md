@@ -6,3 +6,7 @@ A list of useful resources...
 
 [Online JSX Compiler] (http://facebook.github.io/react/jsx-compiler.html)
 
+[How to think in terms of React components](http://facebook.github.io/react/docs/thinking-in-react.html)
+
+
+

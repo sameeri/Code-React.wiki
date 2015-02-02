@@ -4,7 +4,7 @@ A list of useful resources...
 
 [A Facebook like Comment Box tutorial](http://facebook.github.io/react/docs/tutorial.html)
 
-[The Simian's talk on Angular vs React](https://github.com/the-simian/OKCJS-December-2014-Angular-and-React)
+[The Simian's talk on Angular vs React @OKCJS](https://github.com/the-simian/OKCJS-December-2014-Angular-and-React)
 
 [Online JSX Compiler] (http://facebook.github.io/react/jsx-compiler.html)
 

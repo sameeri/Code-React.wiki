@@ -1,6 +1,8 @@
 A list of useful resources...
 
-[Why React?](http://facebook.github.io/react/docs/why-react.html)
+[Why use React?](http://facebook.github.io/react/docs/why-react.html)
+
+[Why did the React guys(Facebook, Instagram) build React?](http://facebook.github.io/react/blog/2013/06/05/why-react.html)
 
 [How to think in terms of React components](http://facebook.github.io/react/docs/thinking-in-react.html)
 

@@ -8,6 +8,8 @@ A list of useful resources...
 
 [A Facebook like Comment Box tutorial](http://facebook.github.io/react/docs/tutorial.html)
 
+[React TOP Level API](http://facebook.github.io/react/docs/top-level-api.html)
+
 [React VirtualDOM Terminology](http://facebook.github.io/react/docs/glossary.html)
 
 [The Simian's talk on Angular vs React @OKCJS](https://github.com/the-simian/OKCJS-December-2014-Angular-and-React)

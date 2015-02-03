@@ -1,5 +1,7 @@
 A list of useful resources...
 
+[Why React?](http://facebook.github.io/react/docs/why-react.html)
+
 [How to think in terms of React components](http://facebook.github.io/react/docs/thinking-in-react.html)
 
 [A Facebook like Comment Box tutorial](http://facebook.github.io/react/docs/tutorial.html)

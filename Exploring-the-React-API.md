@@ -130,6 +130,8 @@ var specificationObject = {render: function(){return React.createElement('h1', n
 var HelloWorldComponent = React.createClass(specificationObject);
 ```
 
+This only creates a component specification. To make it appear on the screen, you would have to invoke another API method called React.render()
+
 ### React.render()
 
 ```sh

@@ -98,3 +98,9 @@ console.log(ourComponentInstance);
 ```
 
 The output is still a ReactElement, the same kind of object we got when we just invoked the component function.
+We could also pass the configuration object, as the second parameter.
+
+```js
+var ourComponentInstance = React.createElement(ourComponent, {name:"sameeri"});
+```
+

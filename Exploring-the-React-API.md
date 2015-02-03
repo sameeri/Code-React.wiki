@@ -104,23 +104,47 @@ We could also pass the configuration object, as the second parameter.
 var ourComponentInstance = React.createElement(ourComponent, {name:"sameeri"});
 ```
 
-We can create our components so.. Usually our component would be a composition of components. Like a `ul` with a list of items. React provides us a way to create many of the html elements as components.
+### Creating HTML elements
+
+ React provides us a way to create many of the html elements as components.
 We could create a div element so
 
 ```js
 var div = React.createElement('div', null, 'Some text inside the div');
 ```
+### Understanding composition
 
-Composition can be seen like this..
+We can create our components so.. Usually our component would be a composition of components. Like a `ul` with a list of items. Composition can be seen like this..
 
 ```js
 var childDiv = React.createElement('div', null, 'Child Div');
 var parentContainer = React.createElement('div', null, childDiv, 'I am the parent container');
 ```
 
+### Hello World Component
+
 Armed with this knowledge, let's create our component that displays "Hello World!" as a h1 tag on the screen. 
 
 ```js
 var specificationObject = {render: function(){return React.createElement('h1', null, 'Hello World!'}};
 var HelloWorldComponent = React.createClass(specificationObject);
+```
+
+### React.render()
+
+```sh
+ ReactComponent render(
+  ReactElement element,
+  DOMElement container,
+  [function callback]
+)
+```
+
+To actually display the component on the screen, we have to `render` it. The way React enables us to do this is via the `React.render()` method. React.render() expects an instance of a component, and where in the page it should render, that is a container element, so create an instance of your component and pass it to this method to make your component appear on screen.
+
+```js
+var specificationObject = {render: function(){return React.createElement('h1', null, 'Hello World!'}};
+var HelloWorldComponent = React.createClass(specificationObject);
+var container = document.getElementById('container'); //assuming such an element exists in your page.
+React.render(React.createElement(HelloWorldComponent), container);
 ```

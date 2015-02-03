@@ -61,3 +61,9 @@ Let's pass in a `configuration` object. This is a plain JavaScript object that w
 var ourComponentInvocation = ourComponent({name:"Sameeri", role: "Engineer"});
 console.log(ourComponentInvocation);
 ```
+
+The configuration object passed is stored as is, inside the ReactElement being created on the `props` property.
+
+```js
+{"key":null,"ref":null,"_owner":null,"_context":{},"_store":{"validated":false,"props":{"name":"Sameeri","role":"Engineer"}}}
+```

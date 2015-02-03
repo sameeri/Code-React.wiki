@@ -6,6 +6,8 @@ This repository will discuss the React.js library.
 
 [Introduction](Introduction)
 
+[Exploring the React API](Exploring-the-React-API)
+
 [Pictorial representation of a component](Pictorial-representation-of-a-component)
 
 [React component's lifecycle methods](React-Component-Lifecycle-methods)

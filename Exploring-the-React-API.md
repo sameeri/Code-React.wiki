@@ -55,4 +55,9 @@ It produces an object. This object is a `ReactElement`. It has the following pro
 {"key":null,"ref":null,"_owner":null,"_context":{},"_store":{"validated":false,"props":{}}}
 ``` 
 
+Let's pass in a `configuration` object. This is a plain JavaScript object that would be configuring the component. 
 
+```js
+var ourComponentInvocation = ourComponent({name:"Sameeri", role: "Engineer"});
+console.log(ourComponentInvocation);
+```

@@ -19,3 +19,40 @@ console.log(ourComponent);//Error would be thrown in the previous statement.
 var ourComponent = React.createClass({});//An Empty specification object.
 console.log(ourComponent);//Error would be thrown in the previous statement.
 ```
+
+So, let's put a render() method on the object and see what happens..
+
+```js
+var specificationObject = {render: function(){
+}};
+var ourComponent = React.createClass(specificationObject);
+console.log(ourComponent);
+```
+
+
+```js
+\\Output of the console statement..
+function (config, children) {
+    // This factory should not be called when JSX is used. Use JSX instead.
+    if ("production" !== "development") {
+      warnForLegacyFactoryCall();
+    }
+    return factory.apply(this, arguments);
+  }
+```
+
+ourComponent is a function. It takes two parameters, config and children.
+Let's see what happens if we invoke the function with nothing.
+
+```js
+var ourComponentInvocation = ourComponent();
+console.log(ourComponentInvocation);
+```
+
+It produces an object. This object is a `ReactElement`. It has the following properties on it.
+
+```js
+{"key":null,"ref":null,"_owner":null,"_context":{},"_store":{"validated":false,"props":{}}}
+``` 
+
+

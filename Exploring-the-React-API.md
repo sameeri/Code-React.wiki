@@ -2,6 +2,8 @@ It's time to explore the React API.
 
 Given, you have included React as a source in your web page/web application, React should be available as a global object, which is called.. `React`.
 
+### React
+
 ```js
 console.log('The React global object.', React);
 console.log(window.React);
@@ -10,6 +12,12 @@ console.log('React and window.React are the same object', React === window.React
 
 This object, React is an `object namespace`, and exposes a bunch of functionality, as it's `API`.
 Since the primary focus of React is `re-usable components`, let's start there!
+
+### React.createClass()
+
+```sh
+ReactClass React.createClass(specificationObject)
+```
 
 React provides a function called `createClass()`. This method expects a `component specification object`, which has at the minimum, a `render()` method, on it. Thus the following two lines of code, would cause React to throw an error.
 
@@ -67,3 +75,26 @@ The configuration object passed is stored as is, inside the ReactElement being c
 ```js
 {"key":null,"ref":null,"_owner":null,"_context":{},"_store":{"validated":false,"props":{"name":"Sameeri","role":"Engineer"}}}
 ```
+
+### React.createElement()
+
+```sh
+ReactElement React.createElement(string/ReactClass type,
+  [object props],
+  [children ...])
+```sh
+
+The React.createClass() returns a function. It's a `ReactClass`. We can think of it as a JavaScript constructor function that can produce a lot of objects of a certain component type. 
+
+React provides an API function to create an instance of a component, `React.createElement()`.
+Let's see how to use this API call.
+
+```js
+var specificationObject = {render: function(){
+}};
+var ourComponent = React.createClass(specificationObject);
+var ourComponentInstance = React.createElement(ourComponent);
+console.log(ourComponentInstance);
+```
+
+The output is still a ReactElement, the same kind of object we got when we just invoked the component function.

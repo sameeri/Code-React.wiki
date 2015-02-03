@@ -104,3 +104,9 @@ We could also pass the configuration object, as the second parameter.
 var ourComponentInstance = React.createElement(ourComponent, {name:"sameeri"});
 ```
 
+Armed with this knowledge, let's create our component that displays "Hello World!" as a h1 tag on the screen. 
+
+```js
+var specificationObject = {render: function(){return React.createElement('h1', null, 'Hello World!'}};
+var HelloWorldComponent = React.createClass(specificationObject);
+```

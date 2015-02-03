@@ -8,7 +8,7 @@ A list of useful resources...
 
 [A Facebook like Comment Box tutorial](http://facebook.github.io/react/docs/tutorial.html)
 
-[React TOP Level API](http://facebook.github.io/react/docs/top-level-api.html)
+[React Top Level API](http://facebook.github.io/react/docs/top-level-api.html)
 
 [Component Specification and Lifecycle](http://facebook.github.io/react/docs/component-specs.html)
 

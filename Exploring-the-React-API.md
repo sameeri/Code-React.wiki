@@ -104,6 +104,20 @@ We could also pass the configuration object, as the second parameter.
 var ourComponentInstance = React.createElement(ourComponent, {name:"sameeri"});
 ```
 
+We can create our components so.. Usually our component would be a composition of components. Like a `ul` with a list of items. React provides us a way to create many of the html elements as components.
+We could create a div element so
+
+```js
+var div = React.createElement('div', null, 'Some text inside the div');
+```
+
+Composition can be seen like this..
+
+```js
+var childDiv = React.createElement('div', null, 'Child Div');
+var parentContainer = React.createElement('div', null, childDiv, 'I am the parent container');
+```
+
 Armed with this knowledge, let's create our component that displays "Hello World!" as a h1 tag on the screen. 
 
 ```js

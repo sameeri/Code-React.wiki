@@ -12,6 +12,8 @@
 
 ## Building components:
 
+> "React is all about building reusable components. In fact, with React the only thing you do is build components. Since they're so encapsulated, components make code reuse, testing, and separation of concerns easy." - [React](http://facebook.github.io/react/docs/why-react.html)
+
 * The React library exposes a global `React` namespace that developers can interact with.
 * You can use `console.log(React)` to see what the API looks like.
 * At the core of React, you should try to think about it as a `Component Builder`.

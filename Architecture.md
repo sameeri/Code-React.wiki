@@ -35,6 +35,7 @@ As a result many have made attempts to redefine or at least make this mental mod
 * Fluxible
 * Redux
 * Relay
+* lux
 
 and the list grows. Many have since redux started appreciating its principles and have taken it as a defacto standard for building react based applications.
 

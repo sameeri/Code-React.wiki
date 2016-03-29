@@ -1,7 +1,7 @@
 Saibaba Vinayakaya Namaha!
 ------- ------------------
 
-Building react components is one thing. Building applications that use react components is another thing. Since react is the `V`, it can be theoretically used in any UI architectural model. However, Facebook, the creators of react, have proposed a model to help build react applications. `Flux`. Flux in my opinion is a mental model. A way of answering questions such as:
+Building react components is one thing. Building applications that use react components is another thing. Since react is just the `V` (the focus of the library is only on the UI and to think in terms of concepts), it can be used in any UI architectural model such as an MVC. However, Facebook, the creators of react, have proposed a model to help build react applications. `Flux`. Flux in my opinion is a mental model. Its more of an architectural pattern than a framework. It is a way of answering questions such as:
 
 * Where do i store application state (data)?
 * How do the views get data and interact with the elements that store the application data?
@@ -9,18 +9,24 @@ Building react components is one thing. Building applications that use react com
 
 ### The flux elements aka flux players
 
+With every architectural pattern, certain key elements/components exist. Each of them would have a clear responsibility and concern. They would have a specific role. Some unique characteristics. 
+
+Flux is no different. It has certain key elements. These elements form the vocabulary and set the tone for a discussion at the architecture level. (For a pattern sets up vocabulary to communicate ideas).
+
+#### Flux Vocabulary
+
 * Actions
 * Action Creators
 * Dispatcher
 * Stores
 * Views
-* 
+* Controller Views
 
 ### To flux or not to flux - That is the question!
 
-Since the flux documentation and examples are a little obscure, people have had a lot of issues understanding or mapping the mental model out clearly. The prescription does not have any rules, any constraints. It just demonstrates how data should flow and names its players.
+Since the flux documentation and examples are a little obscure, people have had a lot of issues understanding or mapping the mental model out clearly. The flux prescription does not have any rules, any constraints. It just demonstrates how data should flow and names its players.
 
-As a result many have made attempts to redefine or atleast make this mental model simpler. Either by imposing certain constraints or by smoothing out the vocabulary. A great list of such thinkers and their models has resulted in confusion. Confusion as to whether use flux or one of these variants.
+As a result many have made attempts to redefine or at least make this mental model simpler. Either by imposing certain constraints or by smoothing out the vocabulary. A great list of such thinkers and their models has resulted in confusion. Confusion as to whether to use flux or one of these variants.
 
 * Reflux
 * Fluxxor
@@ -28,7 +34,8 @@ As a result many have made attempts to redefine or atleast make this mental mode
 * NuclearJS
 * Fluxible
 * Redux
+* Relay
 
 and the list grows. Many have since redux started appreciating its principles and have taken it as a defacto standard for building react based applications.
 
-However it is important to note that all these variants are flux based. They are children to say the least of this mother.
+However it is important to note that all these variants are flux based. They are children to say the least of this mother. They just improvise the concepts presented by flux.

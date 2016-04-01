@@ -1,5 +1,7 @@
 A list of useful resources...
 
+### From the React docs
+
 [Why use React?](http://facebook.github.io/react/docs/why-react.html)
 
 [Why did the React guys(Facebook, Instagram) build React?](http://facebook.github.io/react/blog/2013/06/05/why-react.html)
@@ -14,11 +16,10 @@ A list of useful resources...
 
 [React VirtualDOM Terminology](http://facebook.github.io/react/docs/glossary.html)
 
+### Awesomeness
+
+[Awesome-React](https://github.com/enaqx/awesome-react)
+
+### From the community
+
 [The Simian's talk on Angular vs React @OKCJS](https://github.com/the-simian/OKCJS-December-2014-Angular-and-React)
-
-
-
-
-
-
-

@@ -9,9 +9,9 @@ Building react components is one thing. Building applications that use react com
 
 ### The flux elements aka flux players
 
-With every architectural pattern, certain key elements/components exist. Each of them would have a clear responsibility and concern. They would have a specific role. Some unique characteristics. 
+With every architectural pattern, certain key elements/players exist. I call these `players` here rather than software components to steer away from causing confusion with React components. Each of them would have a clear responsibility and concerns. They would have a specific role to play. Some unique characteristics. 
 
-Flux is no different. It has certain key elements. These elements form the vocabulary and set the tone for a discussion at the architecture level. (For a pattern sets up vocabulary to communicate ideas).
+Flux is no different. It has certain key elements/players. These elements form the `vocabulary` and set the tone for a discussion at the architecture level. (For, a pattern sets up vocabulary to communicate ideas).
 
 #### Flux Vocabulary
 
@@ -24,7 +24,7 @@ Flux is no different. It has certain key elements. These elements form the vocab
 
 ### To flux or not to flux - That is the question!
 
-Since the flux documentation and examples are a little obscure, people have had a lot of issues understanding or mapping the mental model out clearly. The flux prescription does not have any rules, any constraints. It just demonstrates how data should flow and names its players.
+Since the [flux documentation and examples are a little obscure](What the Flux), people have had a lot of [issues understanding or mapping the mental model out clearly](What the Flux). The flux prescription does not have any rules, any constraints. It just demonstrates how data should flow and names its players.
 
 As a result many have made attempts to redefine or at least make this mental model simpler. Either by imposing certain constraints or by smoothing out the vocabulary. A great list of such thinkers and their models has resulted in confusion. Confusion as to whether to use flux or one of these variants.
 

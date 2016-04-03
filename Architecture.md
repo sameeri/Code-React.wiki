@@ -39,4 +39,4 @@ As a result many have made attempts to redefine or at least make this mental mod
 
 and the list grows. Many have since redux started appreciating its principles and have taken it as a defacto standard for building react based applications.
 
-However it is important to note that all these variants are flux based. They are children to say the least of this mother. They just improvise the concepts presented by flux. Either by introducing code elements or by introducing constraints on the model or having better definitions for the players or introducing principles from the wild.
+However it is important to note that all these variants are flux based. They are children to say the least, of this mother. They just improvise the concepts presented by flux. Either by introducing code elements or by introducing constraints on the model or having better definitions for the players or introducing principles from the wild.

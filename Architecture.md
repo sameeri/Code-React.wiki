@@ -26,7 +26,7 @@ Flux is no different. It has certain key elements/players. These elements form t
 
 Since the [flux documentation and examples are a little obscure](What the Flux), people have had a lot of [issues understanding or mapping the mental model out clearly](What the Flux). The flux prescription does not have any rules, any constraints. It just demonstrates how data should flow and names its players.
 
-As a result many have made attempts to redefine or at least make this mental model simpler. Either by imposing certain constraints or by smoothing out the vocabulary. A great list of such thinkers and their models has resulted in confusion. Confusion as to whether to use flux or one of these variants.
+As a result many have made attempts to redefine or at least make this mental model simpler. Either by imposing certain constraints or by smoothing out the vocabulary. A great list of such thinkers and their models has resulted in confusion. Confusion as to whether to use flux or one of these variants. And the differences in each model.
 
 * Reflux
 * Fluxxor

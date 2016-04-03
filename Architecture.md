@@ -1,11 +1,13 @@
 Saibaba Vinayakaya Namaha!
 ------- ------------------
 
-Building react components is one thing. Building applications that use react components is another thing. Since react is just the `V` (the focus of the library is only on the UI and to think in terms of concepts), it can be used in any UI architectural model such as an MVC. However, Facebook, the creators of react, have proposed a model to help build react applications. `Flux`. Flux in my opinion is a mental model. Its more of an architectural pattern than a framework. It is a way of answering questions such as:
+Building react components is one thing. Building applications that use react components is another thing. Since react is just the `V` (the focus of the library is only on the UI and to think in terms of concepts), it can be used in any UI architectural model such as an MVC. However, Facebook, the creators of react, have proposed a model to help build react applications. `Flux`. Flux in my opinion is a mental model. Its more of an architectural pattern than a framework. It is the representation of certain ideas. It is a way of answering questions such as:
 
 * Where do i store application state (data)?
 * How do the views get data and interact with the elements that store the application data?
 * How to manage application state changes?
+
+People get kinda confused when they do not see an Angular level implementation as they expect a full blown framework, as  there is an npm module called Flux. 
 
 ### The flux elements aka flux players
 
